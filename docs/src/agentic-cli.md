@@ -224,6 +224,34 @@ For GitHub Copilot CLI, connecting MCP servers (both local and remote) is modera
 See the [Instructor-led session page](/instructor/) for the internal MCP server approval process and the internal AI Marketplace.
 :::
 
+## Training recordings
+
+The descriptions below summarize the main topics covered in each recording, based on its transcript. Open a link to watch the recording in SharePoint; sign in if prompted.
+
+### GitHub Copilot 101 — June 2026 (by Microsoft)
+
+Microsoft presents GitHub Copilot’s 2026 agentic experience through a realistic feature-delivery scenario. The session covers the Copilot CLI and VS Code, ask/plan/edit/agent modes, model and context choices, custom instructions, slash commands, custom agents, skills, MCP servers, and balancing autonomy with approvals and security.
+
+[Watch GitHub Copilot 101 — June 2026](https://worldline365.sharepoint.com/:v:/r/sites/GenerativeAIQA/Documents%20partages/Training%20Recording/GitHub%20Copilot/GitHub%20Copilot%20101%20-%20June%202026.mp4?csf=1&web=1&e=pBIXO2)
+
+### Claude Code 101 — February 2026 (by Anthropic)
+
+A practical introduction to Claude Code in the terminal and VS Code. It demonstrates exploring a repository, generating project guidance with `/init` and `CLAUDE.md`, planning a feature, managing context and permissions, and then carrying out a development task.
+
+[Watch Claude Code 101 — February 2026](https://worldline365.sharepoint.com/:v:/r/sites/GenerativeAIQA/Documents%20partages/Training%20Recording/Claude%20Code/Claude%20Code%20101%20-%20February%202026.mp4?csf=1&web=1&e=jXWkt1)
+
+### Claude Code 201 — April 2026 (by Anthropic)
+
+An advanced session on longer-running Claude Code workflows: context management, permissions, hooks, and parallel work with subagents, agent teams, and Git worktrees. Includes a code-modernization demo and discussion of reusable skills and workflows.
+
+[Watch Claude Code 201 — April 2026](https://worldline365.sharepoint.com/:v:/r/sites/GenerativeAIQA/Documents%20partages/Training%20Recording/Claude%20Code/Claude%20Code%20201%20-%20April%202026.mp4?csf=1&web=1&e=zjsGjO)
+
+### Claude Code 101 — May 2026 (by Provectus)
+
+A hands-on introduction to Claude Code fundamentals. It covers the agentic loop and project context, refining an idea with prompts and plan mode, and building an application, alongside `CLAUDE.md`, permissions, models, MCP integrations, plugins, and skills.
+
+[Watch Claude Code 101 — May 2026](https://worldline365.sharepoint.com/:v:/r/sites/GenerativeAIQA/Documents%20partages/Training%20Recording/Claude%20Code/Claude%20Code%20101%20-%20May%202026.mp4?csf=1&web=1&e=gt0cVg)
+
 ## 🧪 Exercises
 
 #### Exercise 1 — Install and use an agentic CLI
