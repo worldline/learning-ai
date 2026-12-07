@@ -14,11 +14,11 @@
 
 | Date | Session | Participants recorded |
 |------|---------|-----------------------|
-| February 13, 2026 | Generative to Agentic AI for Developers (restricted session) | <details><summary>7 participants</summary>POLLET VILLARD, SYLVAIN<br>MOUSSAOUI, Yasmina<br>NERI, Alexis<br>LONGUET, JEAN-CHARLES<br>HAMDANI, RIDAE<br>ROUX, JEAN BAPTISTE<br>HADJI, ZAKARIA</details> |
-| July 2, 2026 | AI for Tech: Use LLMs to Help You Code and Create Intelligent Applications | <details><summary>13 participants</summary>MOREAU, Benjamin<br>AUBRY, JEAN-LUC<br>PADRE, BERTRAND<br>GILLIOT, SEBASTIEN<br>BELTRAN, JORGE ANDRES<br>ALLAIN, Guillaume<br>MONTEIL, JULIEN<br>LALLOUE, MAYA<br>ACEVEDO URREGO, ALEJANDRA<br>ELAIHAR, Aya<br>NOWAK, JEREMIE<br>AYADI, AHMED<br>ABIH, Youssra</details> |
-| September 10, 2026 | AI for Tech: Use LLMs to Help You Code and Create Intelligent Applications | <details><summary>12 participants</summary>BAPTISTE, Damien<br>THOMAS, ALAIN<br>BENSOUNA, YACINE<br>SELETLI, Delal<br>CORNUAU, FREDERIC<br>DELRUE, JOSEPH<br>HENNION, BRUNO<br>DIDIERJEAN, Fabrice<br>HULLIN, MAXENCE<br>HUNTER, CLAIRE<br>ELOMARI, MOHAMMED<br>MICHEL, MAXIME</details> |
-| November 11, 2026 | Germany workshop | <details><summary>13 participants (18 registered)</summary>Venu<br>STOJKOVIC, Ana<br>MAUER, Andreas<br>DONADULA, Bindulatha<br>DURAI, Deepika<br>KIZHAKKANKUNNATH, Mohamed-Ashiq<br>LAPINSKAS, Paulius<br>MATETI, Santhosh-Kumar<br>MUENCH, Winfried<br>HUDA, Zia-ul<br>MACAVILCA MONTJOY, Maxuel-Raul<br>FÜTTERER, Martin<br>SHTYKOV, Nikita</details> |
-| November 19, 2026 | AI for Tech: Use LLMs to Help You Code and Create Intelligent Applications | <details><summary>11 participants</summary>PETIT, Gwenael<br>DEGRYCK, VINCENT<br>CARPENTIER, QUENTIN<br>HALLART, SIMON<br>VIREY, PIERRE LOUIS<br>BRILHAULT, AMELIE<br>MARIETTE, HUGOLIN<br>MOLINARD, FLORENT<br>FIMINSKI, Teo<br>DUBOIS, LUDIVINE<br>LUCAS, MAXIME</details> |
+| February 13, 2026 | Generative to Agentic AI for Developers (restricted session) | 7 participants |
+| July 2, 2026 | AI for Tech: Use LLMs to Help You Code and Create Intelligent Applications | 13 participants |
+| September 10, 2026 | AI for Tech: Use LLMs to Help You Code and Create Intelligent Applications | 12 participants |
+| November 11, 2026 | Germany workshop | 13 participants (18 registered) |
+| November 19, 2026 | AI for Tech: Use LLMs to Help You Code and Create Intelligent Applications | 11 participants |
 
 **Total: 56 participant attendances across 5 sessions.**
 

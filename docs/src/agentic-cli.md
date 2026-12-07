@@ -221,7 +221,7 @@ For GitHub Copilot CLI, connecting MCP servers (both local and remote) is modera
 :::
 
 ::: tip Worldline employees
-See the [Instructor-led session page](/instructor/) for the internal MCP server approval process and the internal AI Marketplace.
+See the [Instructor-led session page](https://worldline.github.io/learning-ai/instructor/) for the internal MCP server approval process and the internal AI Marketplace.
 :::
 
 ## Training recordings
