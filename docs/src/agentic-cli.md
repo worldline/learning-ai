@@ -20,13 +20,13 @@ Agentic CLI tools bring AI autonomy directly into the developer's terminal. Unli
 All these CLIs rely on the same principle: reading a context file at the root of the repository to understand the project without being re-briefed each time.
 
 ::: tip Worldline employees
-See the [Instructor-led session page](/instructor/) for internal Claude Code access instructions and resources.
+See the [Instructor-led session page](https://worldline.github.io/learning-ai/instructor/) for internal Claude Code access instructions and resources.
 :::
 
 ## 💬 Join the Community on Slack
 
 ::: tip Worldline employees
-See the [Instructor-led session page](/instructor/) for internal Slack channel links.
+See the [Instructor-led session page](https://worldline.github.io/learning-ai/instructor/) for internal Slack channel links.
 :::
 
 ## [AGENTS.md](https://agents.md/)
@@ -296,5 +296,5 @@ GITHUB_PERSONAL_ACCESS_TOKEN=your_token claude mcp add --scope user github -- np
 - [Agentic AI Foundation (AAIF)](https://agenticai.foundation/)
 
 ::: tip Worldline employees
-See the [Instructor-led session page](/instructor/) for internal documentation links and training recordings.
+See the [Instructor-led session page](https://worldline.github.io/learning-ai/instructor/) for internal documentation links and training recordings.
 :::

@@ -4,7 +4,7 @@ Assistant tools integrated into IDEs can help developers to write code faster an
 This section presents GitHub Copilot, one of the most popular code assistants available today.
 
 ::: tip Worldline employees
-See the [Instructor-led session page](/instructor/) for internal Copilot access instructions and resources.
+See the [Instructor-led session page](https://worldline.github.io/learning-ai/instructor/) for internal Copilot access instructions and resources.
 :::
 
 ## GitHub Copilot
